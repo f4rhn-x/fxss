@@ -35,7 +35,6 @@ CYAN = "\033[96m"; MAGENTA = "\033[95m"; RESET = "\033[0m"; BOLD = "\033[1m"
 BANNER = f"""{CYAN}{BOLD}
   __               
  / _|_  _____ ___  
-
 | |_\\ \\/ / __/ __|  {YELLOW}fxss v17.1 - Modular Edition{CYAN}
 |  _|>  <\\__ \\__ \\  {RESET}Restored CLI + Playwright + Stored + Blind + Reports{CYAN}
 |_| /_/\\_\\___/___/  {RESET}
