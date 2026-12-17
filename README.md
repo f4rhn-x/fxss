@@ -7,7 +7,7 @@
 # hpf (hidden-peramiter-find) coming soon 
 ```
 git clone https://github.com/f4rhn-x/fxss.git
-pip install requests urllib3 --break-system-packages
+pip install requests urllib3 
 chmode +x fxss
 mv /usr/local/bin
 ```
